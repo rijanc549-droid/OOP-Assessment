@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Java file I/O is powerful and flexible.
+BufferedReader makes reading text files easy.
